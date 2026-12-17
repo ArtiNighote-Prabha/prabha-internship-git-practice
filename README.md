@@ -36,6 +36,10 @@ Your Name
 ## Internship
 Prabha Technology Private Limited
 
-# Internship Status: 
-Learning Git and GitHub.
-Project Status: Main branch version.
+<<<<<<< HEAD
+# Internship Status:  
+Completed Git and GitHub training.
+
+Project Status: Main and feature branch changes merged successfully.
+
+>>>>>>> feature/conflict-demo
